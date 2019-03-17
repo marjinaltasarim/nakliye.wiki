@@ -1,0 +1,5 @@
+<a href="https://elektroniksigara.vip" target="_blank">elektronik sigara modelleri</a>
+Son yıllarda ülkemizde de kullanımı yaygınlaşan elektronik sigarayla ilgili merak edilen detaylar var. İngiltere'de yapılan bir araştırma elektronik sigarayla ilgili önemli verileri ortaya koydu. Peki elektronik sigara zararlı mı?
+Günde güne popülerliği artan elektronik sigaraların sağlığa olumsuz bir etkisi bulunup bulunmadığına yönelik soru işaretleri devam ediyor. Elektronik sigaraların uzun dönemde sağlığa etkisiyle ilgili hem dünyada hem de ülkemizde birçok tartışma yer alıyor. BBC, Türkçe olarak yayınlandığı elektronik sigara üzerine yapılmış bilimsel araştırmaları ortaya koydu.
+
+Araştırmaya göre, gerçek sigaradan elektronik sigaraya geçenlerin vücutlarında altı ay sonra, normal sigaraya devam edenlere kıyasla ok daha az kansere yol açan maddeye rastlandı. Uzmanların normal sigaradan elektronik sigaraya geçmeyi düşünenlerin yaşadığı kafa karışıklığını netleştirmeyi amaçladığı, daha önce yapılan bazı araştırmaların elektronik sigaraların da normal sigaralar kadar zararlı olduğu sonucuna vardığı hatırlatılıyor.
