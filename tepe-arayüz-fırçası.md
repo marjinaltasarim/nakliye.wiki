@@ -1,0 +1,5 @@
+<a href="https://www.turuncuecza.com/tepe">tepe arayüz fırçası</a>  , dişleri , diş etlerini ve dili temizlemek için kullanılan bir ağız hijyeni aracıdır . Sıkıca kümelenmiş kıllardan oluşan bir kafadan oluşur-diş macununun üzerine uygulanabilir-ağzın ulaşılması zor alanlarının temizlenmesini kolaylaştıran bir SAP üzerine monte edilir.
+
+Diş fırçaları farklı kıl dokuları, boyutları ve formları ile mevcuttur. Sert kıllı diş fırçaları diş minesine zarar verebilir ve diş etlerini tahriş edebileceğinden çoğu diş hekimi yumuşak bir diş fırçası kullanmanızı önerir.
+
+Her ne kadar ilk olarak bir ağız hijyeni aleti olarak yapılmış olsa da, diş fırçası, özellikle orduda hassas bir temizleme aracı olarak da başka bir kullanım gördü. Bunun nedeni, küçük yerlerde temizlenmesine izin veren birçok küçük ipliğin birçok geleneksel temizleme aracının ulaşamamasıdır.
